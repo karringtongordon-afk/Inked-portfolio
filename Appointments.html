@@ -1,0 +1,136 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Inked</title>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="./Home.html">Home</a></li>
+      <li><a href="./Appointments.html">Appointments</a></li>
+      <li><a href="./Gallery.html">Gallery</a></li>
+      <li><a href=""><img src="./Img/inkdlogo.png" alt=""></a></li>
+      <li><a href="./Meettheartist.html">Meet The Artist</a></li>
+      <li><a href="./Home.html#Contact-info">Contact</a></li>
+      <li><a href="./Faq.html">FAQs</a></li>
+    </ul>
+  </nav>
+
+   <div id="faq">
+     <h1 class="text-dec">Appointments</h1>
+   </div>
+
+   <div id="Appointments">
+     <div class="column-2">
+      <img src="./Img/Portfolio-6.jpg">
+     <video autoplay muted loop playsinline >
+      <source src="./vids/Vid-4.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+     </video>
+      <img src="./Img/Portfolio-7.jpg">
+    </div>
+
+
+    <form action="#" method="post" enctype="multipart/form-data">
+    <h1>Book a Tattoo Appointment</h1>
+
+    <label for="first-name">First Name</label>
+    <input type="text" id="first-name" name="first-name" required>
+
+    <label for="last-name">Last Name</label>
+    <input type="text" id="last-name" name="last-name" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" placeholder="(555) 123‑4567" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="description">Tattoo Description</label>
+    <textarea id="description" name="description" placeholder="Size, placement, style, etc." required></textarea>
+
+    <label for="upload">Upload Inspiration (Optional)</label>
+    <input type="file" id="upload" name="upload" accept="image/*">
+
+    <label for="date">Preferred Date</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="time">Preferred Time</label>
+    <input type="time" id="time" name="time" required>
+
+    <button class="button" type="submit">Submit Request</button>
+  </form>
+   </div>
+
+     <script>
+      document.querySelector("form").addEventListener("submit", function (e) {
+        const firstName = document.getElementById("first-name");
+        const lastName = document.getElementById("last-name");
+        const email = document.getElementById("email");
+        const phone = document.getElementById("phone");
+        const date = document.getElementById("date");
+        const time = document.getElementById("time");
+
+        let errors = [];
+
+    
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const phoneRegex = /^\(?([0-9]{3})\)?[-.●\s]?([0-9]{3})[-.●\s]?([0-9]{4})$/;
+
+        if (firstName.value.trim() === "") {
+        errors.push("First name is required.");
+        }
+
+        if (lastName.value.trim() === "") {
+        errors.push("Last name is required.");
+        }
+
+        if (!emailRegex.test(email.value)) {
+        errors.push("Enter a valid email address.");
+        }
+
+        if (!phoneRegex.test(phone.value)) {
+        errors.push("Enter a valid phone number.");
+        }
+
+        if (date.value === "") {
+        errors.push("Select a date.");
+        }
+
+        if (time.value === "") {
+        errors.push("Select a time.");
+        }
+
+        if (errors.length > 0) {
+        alert(errors.join("\n"));
+        e.preventDefault(); // stop form submission
+        }
+      });
+
+      document.addEventListener("DOMContentLoaded", () => {
+  const currentPage = window.location.pathname.split("/").pop().toLowerCase() || "home.html";
+  const navLinks = document.querySelectorAll("nav ul li a");
+
+  navLinks.forEach(link => {
+    let href = link.getAttribute("href")?.toLowerCase();
+
+    if (!href) return; // skip links without href
+
+    // Normalize href (remove './' if present)
+    href = href.replace("./", "");
+
+    // Check if href matches current page exactly
+    if (href === currentPage) {
+      link.classList.add("active");
+    }
+  });
+});
+    </script>
+
+  
+</body>
+</html>
+
+

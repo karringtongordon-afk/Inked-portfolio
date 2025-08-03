@@ -1,0 +1,132 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inked</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="./Home.html">Home</a></li>
+      <li><a href="./Appointments.html">Appointments</a></li>
+      <li><a href="./Gallery.html">Gallery</a></li>
+      <li><a href=""><img src="./Img/inkdlogo.png" alt=""></a></li>
+      <li><a href="./Meettheartist.html">Meet The Artist</a></li>
+      <li><a href="./Home.html#Contact-info">Contact</a></li>
+      <li><a href="./Faq.html">FAQs</a></li>
+    </ul>
+  </nav>
+
+  <div id="MTA-Hero">
+    <div id="MTA-logo">
+      <h1 class="text-dec">Gallery</h1>
+
+    </div>
+    <img src="./Img/Portfolio-9.jpg" alt="">
+  </div>
+  
+  </div>
+  <div class="carousel-container">
+  <div class="carousel">
+    <div class="card">
+      <img src="./Img/Portfolio-1.jpg" alt="Portfolio 1">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-10.jpg" alt="Portfolio 2">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-3.jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-8 (1).jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-5.jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-6.jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-7.jpg" alt="Portfolio 3">
+    </div>
+  </div>
+</div>
+ 
+<div id="mid-hero">
+  <video autoplay muted loop playsinline >
+      <source src="./vids/Vid-10 (1).mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+</div>
+
+ <div class="row">
+  <div class="column">
+    <img src="./Img/Portfolio-1.jpg">
+    <img src="./Img/Portfolio-2.jpg">
+    <img src="./Img/Portfolio-3.jpg">
+     <video autoplay muted loop playsinline >
+      <source src="./vids/Vid-1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+     <video autoplay muted loop playsinline >
+      <source src="./vids/Vid-2.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    
+  </div>
+  <div class="column">
+     <video autoplay muted loop playsinline >
+      <source src="./vids/Vid-3.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <img src="./Img/Portfolio-6.jpg">
+     <video autoplay muted loop playsinline >
+      <source src="./vids/Vid-4.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <img src="./Img/Portfolio-7.jpg">
+    
+  </div>
+  <div class="column">
+    <img src="./Img/Portfolio-4.jpg">
+    <img src="./Img/Portfolio-5.jpg">
+    <img src="./Img/Portfolio-8 (1).jpg">
+     <video autoplay muted loop playsinline >
+      <source src="./vids/Vid-5.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+     <video autoplay muted loop playsinline >
+      <source src="./vids/Vid-6.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+    
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+  const currentPage = window.location.pathname.split("/").pop().toLowerCase() || "home.html";
+  const navLinks = document.querySelectorAll("nav ul li a");
+
+  navLinks.forEach(link => {
+    let href = link.getAttribute("href")?.toLowerCase();
+
+    if (!href) return; // skip links without href
+
+    // Normalize href (remove './' if present)
+    href = href.replace("./", "");
+
+    // Check if href matches current page exactly
+    if (href === currentPage) {
+      link.classList.add("active");
+    }
+  });
+});
+ </script>
+
+
+  
+</body>
+</html>
+
+

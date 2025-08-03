@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inked - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="./Home.html" aria-current="page">Home</a></li>
+        <li><a href="./Appointments.html">Appointments</a></li>
+        <li><a href="./Gallery.html">Gallery</a></li>
+        <li><a href="#"><img src="./Img/inkdlogo.png" alt="Inked By 9ine Logo" /></a></li>
+        <li><a href="./Meettheartist.html">Meet The Artist</a></li>
+        <li><a href="./Home.html#Contact-info">Contact</a></li>
+        <li><a href="./Faq.html">FAQs</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home-Hero" aria-label="Hero banner with tagline and video">
+      <div id="logo">
+        <h1>Where Pain Meets Precision</h1>
+      </div>
+      <video autoplay muted loop playsinline>
+        <source src="./vids/Vid-1.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <section id="Contact-info" aria-labelledby="contact-info-heading">
+      <img src="./Img/MeettheArtist-1.jpg" alt="Portrait of tattoo artist" />
+      <div id="info">
+        <h2 id="contact-info-heading">Contact Information</h2>
+        <p>Inkedby9ine</p>
+        <p>Email: gettattooed@inkedby9ine.co</p>
+        <p>Phone: (555) 123‑8811</p>
+        <p>Address: 1200 Peachtree Blvd, Suite 400, Tampa, FL 30303</p>
+        <p>Hours: Mon–Sun 9AM–6PM</p>
+      </div>
+    </section>
+
+    <section id="img-port" aria-label="Portfolio">
+      <h2>Portfolio</h2>
+      <div class="row">
+        <article class="column">
+          <img src="./Img/Portfolio-1.jpg" alt="Tattoo portfolio image 1" />
+          <img src="./Img/Portfolio-2.jpg" alt="Tattoo portfolio image 2" />
+          <img src="./Img/Portfolio-3.jpg" alt="Tattoo portfolio image 3" />
+          <video autoplay muted loop playsinline>
+            <source src="./vids/Vid-1.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <video autoplay muted loop playsinline>
+            <source src="./vids/Vid-2.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </article>
+        <article class="column">
+          <video autoplay muted loop playsinline>
+            <source src="./vids/Vid-3.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <img src="./Img/Portfolio-6.jpg" alt="Tattoo portfolio image 6" />
+          <video autoplay muted loop playsinline>
+            <source src="./vids/Vid-4.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <img src="./Img/Portfolio-7.jpg" alt="Tattoo portfolio image 7" />
+        </article>
+        <article class="column">
+          <img src="./Img/Portfolio-4.jpg" alt="Tattoo portfolio image 4" />
+          <img src="./Img/Portfolio-5.jpg" alt="Tattoo portfolio image 5" />
+          <img src="./Img/Portfolio-8 (1).jpg" alt="Tattoo portfolio image 8" />
+          <video autoplay muted loop playsinline>
+            <source src="./vids/Vid-5.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <video autoplay muted loop playsinline>
+            <source src="./vids/Vid-6.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const currentPage = window.location.pathname.split("/").pop().toLowerCase() || "home.html";
+      const navLinks = document.querySelectorAll("nav ul li a");
+
+      navLinks.forEach((link) => {
+        let href = link.getAttribute("href")?.toLowerCase();
+
+        if (!href) return; // skip links without href
+
+        // Normalize href (remove './' if present)
+        href = href.replace("./", "");
+
+        // Check if href matches current page exactly
+        if (href === currentPage) {
+          link.classList.add("active");
+        }
+      });
+    });
+  </script>
+</body>
+</html>

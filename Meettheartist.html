@@ -1,0 +1,87 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Inked</title>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="./Home.html">Home</a></li>
+      <li><a href="./Appointments.html">Appointments</a></li>
+      <li><a href="./Gallery.html">Gallery</a></li>
+      <li><a href=""><img src="./Img/inkdlogo.png" alt=""></a></li>
+      <li><a href="./Meettheartist.html">Meet The Artist</a></li>
+      <li><a href="./Home.html#Contact-info">Contact</a></li>
+      <li><a href="./Faq.html">FAQs</a></li>
+    </ul>
+  </nav>
+  <div id="MTA-Hero">
+    <div id="MTA-logo">
+      <h1>Meet the </h1>
+      <h1 class="text-dec">Artist</h1>
+
+    </div>
+    <img src="./Img/MeettheArtist-2.jpg" alt="">
+  </div>
+  <div id="MTA-info">
+    <img src="./Img/MeettheArtist-1.jpg" alt="">
+    <div class="text">
+      <h2>Meet the Artist</h2>
+      <br>
+      <p>"Welcome to Inked by 9ine — where bold art meets a steady grip. Based in the heart of Tampa, we specialize in tattoos that tell stories, mark moments, and make statements. Whether you’re getting your first piece or adding to your collection, every design is crafted with precision, passion, and purpose. Step into the chair and let the ink speak for you."</p> 
+    </div>
+  </div>
+  <div class="carousel-container">
+  <div class="carousel">
+    <div class="card">
+      <img src="./Img/Portfolio-1.jpg" alt="Portfolio 1">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-10.jpg" alt="Portfolio 2">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-3.jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-8 (1).jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-5.jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-6.jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-7.jpg" alt="Portfolio 3">
+    </div>
+  </div>
+</div>
+<button id="VMG-Button">
+    <h1>View my</h1>
+    <h1 class="text-dec-2">Gallery</h1>
+  </button>
+
+ <script>
+  document.addEventListener("DOMContentLoaded", () => {
+  const currentPage = window.location.pathname.split("/").pop().toLowerCase() || "home.html";
+  const navLinks = document.querySelectorAll("nav ul li a");
+
+  navLinks.forEach(link => {
+    let href = link.getAttribute("href")?.toLowerCase();
+
+    if (!href) return; // skip links without href
+
+    // Normalize href (remove './' if present)
+    href = href.replace("./", "");
+
+    // Check if href matches current page exactly
+    if (href === currentPage) {
+      link.classList.add("active");
+    }
+  });
+});
+ </script>
+</body>
+</html>

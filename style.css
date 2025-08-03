@@ -1,0 +1,418 @@
+*{
+  color: white;
+  margin: 0;
+}
+@font-face {
+  font-family: 'Inkedby9ine';
+  src: url('Myfonts/Chapters\ DEMO.otf') format('truetype');
+}
+body{
+  background-color: rgb(26, 25, 25);
+}
+nav{
+  background-color: #000000ba;
+  height: 70px;
+  width: 100%;
+  position: absolute;
+  z-index: 3;
+}
+nav img{
+  height: 80px;
+  
+}
+nav ul{
+  list-style: none;
+  color: white;
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+nav ul li a {
+  text-decoration: none;
+}
+
+nav ul li a:hover{
+  color: #421f1f;
+  font-weight: bold;
+}
+nav ul li a.active {
+  color: #953838;
+  font-weight: bold;
+  
+}
+
+
+#home-Hero{
+  height: 70vh;
+  width: 100%;
+  position: absolute;
+  overflow: hidden;
+
+}
+#home-Hero video{
+  width: 100%;
+}
+#logo{
+  position: absolute;
+  width: 30%;
+  font-size: 50px;
+   font-family: 'Inkedby9ine';
+  line-height: 120px;
+  padding-left: 30px;
+
+}
+#logo h1{
+  color: rgba(240, 240, 240, 0.749);
+    margin-top: 85px;
+}
+#Contact-info{
+  display: inline-flex;
+  width: 100%;
+  height: 60vh;
+  margin-top: 75vh;
+  align-items: center;
+  overflow: hidden;
+
+  
+}
+#Contact-info h2{
+     font-family: 'Inkedby9ine';
+     font-size: 40px;
+
+}
+#Contact-info img{
+  width: 40%;
+  object-fit: cover;
+
+}
+
+#info{
+  width: 50%;
+  margin-left: 50px;
+  font-size: 20px;
+}
+
+#img-port{
+     font-family: 'Inkedby9ine';
+    font-size: 26px;
+    height: 350vh;
+    width: 98%;
+    padding-left: 15px;
+    overflow: hidden;
+}
+.row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .column {
+      flex: 25%;
+      max-width: 33%;
+      padding: 0px 4px;;
+    }
+
+    .column img,
+    .column video {
+      margin-top: 8px;
+      vertical-align: middle;
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+   .column img:hover,
+  .column video:hover {
+      transform: scale(1.05);
+      
+    }
+    .column video {
+      height: auto;
+    }
+
+    @media screen and (max-width: 800px) {
+      .column {
+        flex: 50%;
+        max-width: 50%;
+      }
+    }
+
+    @media screen and (max-width: 600px) {
+      .column {
+        flex: 100%;
+        max-width: 100%;
+      }
+    }
+
+    /* Meet the Artist*/
+#MTA-Hero{
+  height: 90vh;
+  width: 100%;
+}
+#MTA-Hero img {
+  width: 100% ;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+
+}
+#MTA-logo{
+  position: absolute;
+  width: 95%;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  margin-top: 65vh;
+
+}
+.text-dec{
+  font-family: 'Inkedby9ine';
+  margin-left: 20px;
+}
+#MTA-info{
+  width: 90%;
+  height: 60vh;
+  align-items: center;
+  overflow: hidden;
+  margin: 20px;
+  display: flex;
+}
+.text{
+  flex: 3;
+  padding: 30px;
+}
+.text h2{
+  font-family: 'Inkedby9ine';
+}
+#MTA-info img{
+flex: 2;
+width: 33%;
+height: 100%;
+object-fit: cover;
+object-position: center top;
+}
+
+.carousel-container {
+  overflow-x: auto;
+  padding:  30px 0px;
+  background-color: #111;
+}
+
+.carousel {
+  display: flex;
+  gap: 20px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: scroll;
+}
+
+.card {
+  flex: 0 0 auto;
+  width: 300px;
+  background-color: #1c1c1c;
+  border-radius: 5px;
+  overflow: hidden;
+  scroll-snap-align: start;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+#VMG-Button{
+  display: flex;
+  background-color: #953838;
+  align-items: center;
+  border-radius: 50px;
+  border: #111;
+  font-size: 11px;
+  padding-top: 10px 5px;
+  margin-left: 80%;
+
+}
+#VMG-Button h1{
+  margin-bottom: 0;
+}
+.text-dec-2{
+  font-family: 'Inkedby9ine';
+  margin-left: 10px;
+}
+
+#Gallery-Hero{
+   height: 80vh;
+  width: 100%;
+  position: absolute;
+  overflow: hidden;
+}
+#Gallery-logo{
+position: absolute;
+  width: 95%;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  margin-top: 65vh;
+}
+#Gallery-Hero video{
+  width: 100%;
+  object-position: bottom;
+  object-fit: cover;
+}
+#mid-hero{
+  height: 80vh;
+  width: 100%;
+  overflow: hidden;
+}
+#mid-hero video{
+  object-fit: cover;
+  width: 100%;
+}
+
+.question-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px;
+  background-color: #111;
+  color: white;
+}
+
+.faq-column {
+  flex: 1;
+  min-width: 280px;
+}
+
+.faq-column p {
+  margin-bottom: 16px;
+  line-height: 1.6;
+  background-color: #1c1c1c;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+#faq{
+  padding-top: 70px;
+}
+
+
+
+
+ form {
+      width: 600px;
+      margin: 0 auto;
+      background-color: #00000085;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #ffffff;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    input[type="time"],
+    textarea,
+    input[type="file"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      border: none;
+      background-color: #2a2a2a;
+      color: white;
+    }
+
+    input[type="file"] {
+      padding: 5px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .button {
+      width: 100%;
+      padding: 12px;
+      background-color: #421f1f;
+      color: #111;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #953838;
+    }
+ 
+    #Appointments{
+      display: flex;
+      margin: 30px;
+    }
+    .column-2 {
+      flex: 25%;
+      max-width: 45%;
+      padding: 0px 4px;;
+    }
+
+    .column-2 img,
+    .column-2 video {
+      margin-top: 8px;
+      vertical-align: middle;
+      width: 100%;
+      height: 50vh;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+   .column-2 img:hover,
+  .column-2 video:hover {
+      transform: scale(1.05);
+      
+    }
+    .column-2 video {
+      height: 50vh;
+    }
+
+    #faq h1{
+      font-size: 60px;
+    }
+    
+    .faq-answer {
+  display: none;
+}
+
+.faq-question::after {
+  content: "+";
+  float: right;
+  font-weight: bold;
+  transition: transform .4s ease;
+}
+
+.faq-question.expanded::after {
+  content: "-";
+  transform: rotate(180deg);
+}

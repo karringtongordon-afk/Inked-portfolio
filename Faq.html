@@ -1,0 +1,148 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Inked</title>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="./Home.html">Home</a></li>
+      <li><a href="./Appointments.html">Appointments</a></li>
+      <li><a href="Gallery.html">Gallery</a></li>
+      <li><a href=""><img src="./Img/inkdlogo.png" alt=""></a></li>
+      <li><a href="./Meettheartist.html">Meet The Artist</a></li>
+      <li><a href="./Home.html#Contact-info">Contact</a></li>
+      <li><a href="./Faq.html">FAQs</a></li>
+    </ul>
+  </nav>
+
+ <div id="faq">
+  <h1 class="text-dec">Frequently Asked Question</h1>
+ </div>
+  
+  <div class="question-section">
+  <div class="faq-column">
+    <p class="faq-question">Q: Where are you located?</p>
+    <p class="faq-answer">I’m based in Tampa, Florida. Exact location details are provided after booking for privacy and safety.</p>
+    <p class="faq-question">Q: How do I book an appointment?</p>
+    <p class="faq-answer"> A: You can book directly through my website or by messaging me on Instagram @InkedBy9ine. A deposit is required to secure your spot.</p>
+    <p class="faq-question">Q: Do you take walk-ins?</p>
+    <p class="faq-answer">A: I mainly work by appointment to ensure quality and time for each client. Occasionally, I open up for walk-ins—follow my social media to stay updated.</p>
+    <p class="faq-question">Q: What kind of tattoos do you specialize in?</p>
+    <p class="faq-answer">A: I specialize in bold linework, black & gray, custom lettering, and detailed realism. Got a vision? Let’s bring it to life.</p>
+</div>
+
+ <div class="faq-column">
+    <p class="faq-question">Q: Do you do cover-ups or touch-ups?</p>
+    <p class="faq-answer">A: Yes, I offer both. Send a clear photo of the existing tattoo and I’ll let you know what’s possible.</p>
+    <p class="faq-question">Q: Is the deposit refundable?</p>
+    <p class="faq-answer"> A: Deposits are non-refundable but transferable with at least 48 hours' notice for rescheduling.</p>
+    <p class="faq-question">Q: Do you take walk-ins?</p>
+    <p class="faq-answer">A: I mainly work by appointment to ensure quality and time for each client. Occasionally, I open up for walk-ins—follow my social media to stay updated.</p>
+    <p class="faq-question">Q: How should I prepare for my tattoo?</p>
+    <p class="faq-answer">A: Get a good night’s sleep, eat a solid meal, and stay hydrated. Avoid alcohol and blood thinners 24 hours before your session.</p>
+  </div>
+  
+</div>
+
+ <div class="carousel-container">
+  <div class="carousel">
+    <div class="card">
+      <img src="./Img/Portfolio-1.jpg" alt="Portfolio 1">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-10.jpg" alt="Portfolio 2">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-3.jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-8 (1).jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-5.jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-6.jpg" alt="Portfolio 3">
+    </div>
+    <div class="card">
+      <img src="./Img/Portfolio-7.jpg" alt="Portfolio 3">
+    </div>
+  </div>
+</div>
+<button id="VMG-Button">
+    <h1>View my</h1>
+    <h1 class="text-dec-2">Gallery</h1>
+  </button>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+  const questions = document.querySelectorAll(".faq-question");
+
+  questions.forEach(question => {
+    const answer = question.nextElementSibling;
+
+    // Hide all answers on load
+    answer.style.display = "none";
+
+    question.addEventListener("click", () => {
+      const isExpanded = question.classList.contains("expanded");
+
+      // Close all answers (optional - for accordion effect)
+      document.querySelectorAll(".faq-answer").forEach(ans => ans.style.display = "none");
+      document.querySelectorAll(".faq-question").forEach(q => q.classList.remove("expanded"));
+
+      if (!isExpanded) {
+        answer.style.display = "block";
+        question.classList.add("expanded");
+      } else {
+        answer.style.display = "none";
+        question.classList.remove("expanded");
+      }
+    });
+  });
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  const currentPage = window.location.pathname.split("/").pop().toLowerCase() || "home.html";
+  const navLinks = document.querySelectorAll("nav ul li a");
+
+  navLinks.forEach(link => {
+    let href = link.getAttribute("href")?.toLowerCase();
+
+    if (!href) return; // skip links without href
+
+    // Normalize href (remove './' if present)
+    href = href.replace("./", "");
+
+    // Check if href matches current page exactly
+    if (href === currentPage) {
+      link.classList.add("active");
+    }
+  });
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  const currentPage = window.location.pathname.split("/").pop().toLowerCase() || "home.html";
+  const navLinks = document.querySelectorAll("nav ul li a");
+
+  navLinks.forEach(link => {
+    let href = link.getAttribute("href")?.toLowerCase();
+
+    if (!href) return; // skip links without href
+
+    // Normalize href (remove './' if present)
+    href = href.replace("./", "");
+
+    // Check if href matches current page exactly
+    if (href === currentPage) {
+      link.classList.add("active");
+    }
+  });
+});
+
+  </script>
+</body>
+</html>
